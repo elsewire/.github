@@ -2,11 +2,11 @@
 
 **Elsewire** is a self-hosted messenger for Android by **Zero HQ**. Choose a server, create a profile and exchange messages and files with other accounts on that instance.
 
-### 0.3.0 · Authentication and recovery
+### 0.4.0 · Groups and channels
 
-[Run a local instance](https://github.com/elsewire/standalone) · [Build for Android](https://github.com/elsewire/android) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.3.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.3.0/components.json)
+[Run a local instance](https://github.com/elsewire/standalone) · [Build for Android](https://github.com/elsewire/android) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.4.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.4.0/components.json)
 
-Create an account with email or an encrypted key file. Open the file on a second device to pick up the conversation. Add an authenticator app, review connected devices and use a trusted device to recover access after a waiting period.
+Start a private group where everyone can post, or a channel where owners and admins publish announcements. Add accounts by username, appoint admins and moderate posts. New members can read up to 64 recent posts.
 
 | Component | Purpose |
 | --- | --- |
@@ -15,7 +15,7 @@ Create an account with email or an encrypted key file. Open the file on a second
 | [Protocol](https://github.com/elsewire/protocol) | Define the Protobuf wire format |
 | [Core](https://github.com/elsewire/server-core) | Route requests and limit traffic |
 | [Identity](https://github.com/elsewire/server-identity) | Manage credentials, sessions and recovery |
-| [Messaging](https://github.com/elsewire/server-messaging) | Store messages, check file access and track delivery |
+| [Messaging](https://github.com/elsewire/server-messaging) | Store messages, enforce room and file access and track delivery |
 
 ### Testing and security
 
