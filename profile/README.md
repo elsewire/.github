@@ -2,11 +2,11 @@
 
 **Elsewire** is a self-hosted messenger for Android by **Zero HQ**. Choose a server, create a profile and exchange messages and files with other accounts on that instance.
 
-### 0.2.0 · Media, files and synchronization
+### 0.3.0 · Authentication and recovery
 
-[Run a local instance](https://github.com/elsewire/standalone) · [Build for Android](https://github.com/elsewire/android) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.2.0)
+[Run a local instance](https://github.com/elsewire/standalone) · [Build for Android](https://github.com/elsewire/android) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.3.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.3.0/components.json)
 
-Try it with two Android emulators and the local test mailbox. Find the other account by username, tap the paperclip and choose a file. Sign in on another device with the same account to catch up and save a copy. Photos and videos travel as documents.
+Create an account with email or an encrypted key file. Open the file on a second device to pick up the conversation. Add an authenticator app, review connected devices and use a trusted device to recover access after a waiting period.
 
 | Component | Purpose |
 | --- | --- |
@@ -14,7 +14,7 @@ Try it with two Android emulators and the local test mailbox. Find the other acc
 | [libelsewire](https://github.com/elsewire/libelsewire) | Persist client state, retry transfers and synchronize messages |
 | [Protocol](https://github.com/elsewire/protocol) | Define the Protobuf wire format |
 | [Core](https://github.com/elsewire/server-core) | Route requests and limit traffic |
-| [Identity](https://github.com/elsewire/server-identity) | Verify email addresses and manage sessions |
+| [Identity](https://github.com/elsewire/server-identity) | Manage credentials, sessions and recovery |
 | [Messaging](https://github.com/elsewire/server-messaging) | Store messages, check file access and track delivery |
 
 ### Testing and security
