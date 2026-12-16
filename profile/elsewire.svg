@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="title">
+  <title id="title">Elsewire</title>
+  <rect width="1200" height="260" rx="24" fill="#060706"/>
+  <g fill="none" stroke="#FAFAF8" stroke-width="15" transform="translate(66 77)">
+    <path d="M75 5H8V105H75M8 54H65M99 0V112"/>
+    <path d="M180 48C165 27 125 33 125 53C125 76 177 63 177 89C177 112 134 114 121 94"/>
+    <path id="e" d="M267 94C246 120 201 107 201 72C201 24 268 23 268 72H201"/>
+    <path d="M289 34L311 104H316L337 42H341L362 104H367L389 34M413 35V112M413 2V18M444 35V112M444 71Q444 37 482 39"/>
+    <path d="M557 94C536 120 491 107 491 72C491 24 558 23 558 72H491"/>
+  </g>
+  <g fill="none" stroke="#DEFF00" stroke-width="14" stroke-linecap="round">
+    <path d="M755 76H864C937 76 944 184 1017 184H1220"/>
+    <path d="M707 130H834C907 130 914 238 987 238H1220"/>
+    <path d="M755 184H804C877 184 884 292 957 292"/>
+    <path d="M885 -32C958 -32 965 76 1038 76H1220"/>
+    <path d="M816 22H894C967 22 974 130 1047 130H1220"/>
+  </g>
+</svg>
