@@ -2,15 +2,13 @@
 
 **Elsewire** is a self-hosted messenger by **Zero HQ**. Choose an instance, create an account and send direct text. Use Android for files, groups and channels.
 
-### 0.8.0 · Bots and native desktop
+### 0.9.0 · Stability and recovery
 
-[Run a local instance](https://github.com/elsewire/standalone/tree/v0.8.0) · [Build for Android](https://github.com/elsewire/android/tree/v0.7.0) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.8.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.8.0/components.json)
+[Run a local instance](https://github.com/elsewire/standalone/tree/v0.9.0) · [Build for Android](https://github.com/elsewire/android/tree/v0.7.0) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.9.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.9.0/components.json)
 
-[Try the Bot API](https://github.com/elsewire/standalone/blob/v0.8.0/BOTS.md) with a local account. Send cloud text to a bot, poll for the update and reply under the bot's own identity. A bot can reply only after that account starts the conversation.
+[Upgrade from 0.8.0](https://github.com/elsewire/standalone/tree/v0.9.0#upgrade-to-090) without changing database schemas. In the upgrade test, a bot picked up an unconfirmed Android message and replied. The reply reached the original session without another sign-in. [Try the Bot API](https://github.com/elsewire/standalone/blob/v0.9.0/BOTS.md) on your own instance.
 
-[Explore Desktop](https://github.com/elsewire/desktop/tree/v0.8.0) for Linux and Windows. The source preview adapts Telegram Desktop 7.5.3 to Elsewire with a local Rust worker. The workers exchanged cloud and Secret Chat text on Linux and under Wine. A Linux desktop build exchanged messages with a bot. Full Windows application verification remains open.
-
-Already self-hosting? [Back up and migrate the stack](https://github.com/elsewire/standalone/tree/v0.8.0#upgrade-to-080) before enabling bots.
+[Desktop](https://github.com/elsewire/desktop/tree/v0.9.0) uses less memory when opening large vaults and can retry cloud messages while the Secret Chat inbox is offline. The preview adapts Telegram Desktop 7.5.3 to Elsewire with a local Rust worker. The Linux worker sent text to Android. The full Windows application and physical audio remain unverified.
 
 | Component | Purpose |
 | --- | --- |
@@ -24,6 +22,6 @@ Already self-hosting? [Back up and migrate the stack](https://github.com/elsewir
 
 ### Testing and security
 
-This source preview includes no hosted instance, public APK or desktop binaries. Use synthetic accounts and files on a private host. The operator can read cloud messages and attachments and sees Secret Chat routing metadata, timing and sizes. Secret Chat text lacks forward secrecy. Neither text nor voice has had an external security audit. See the [security limits](https://github.com/elsewire/standalone/tree/v0.8.0#secret-chats).
+This source preview includes no hosted instance, public APK or desktop binaries. Use synthetic accounts and files on a private host. The operator can read cloud messages and attachments and sees Secret Chat routing metadata, timing and sizes. Secret Chat text lacks forward secrecy. Neither text nor voice has had an external security audit. See the [security limits](https://github.com/elsewire/standalone/tree/v0.9.0#secret-chats).
 
 [Report a vulnerability privately](https://github.com/elsewire/.github/security/advisories/new). Please keep sensitive details out of public issues.
