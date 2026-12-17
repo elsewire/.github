@@ -2,13 +2,13 @@
 
 **Elsewire** is a self-hosted messenger by **Zero HQ**. Choose an instance, create an account and exchange direct text on Android, Linux or Windows.
 
-### 0.5.0 · Desktop
+### 0.6.0 · Secret Chats
 
-[Run a local instance](https://github.com/elsewire/standalone/tree/v0.5.0) · [Build for desktop](https://github.com/elsewire/desktop/tree/v0.5.0) · [Build for Android](https://github.com/elsewire/android/tree/v0.4.0) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.5.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.5.0/components.json)
+[Run a local instance](https://github.com/elsewire/standalone/tree/v0.6.0) · [Build for desktop](https://github.com/elsewire/desktop/tree/v0.6.0) · [Build for Android](https://github.com/elsewire/android/tree/v0.6.0) · [Release notes](https://github.com/elsewire/standalone/releases/tag/v0.6.0) · [Component revisions](https://github.com/elsewire/standalone/releases/download/v0.6.0/components.json)
 
-The new desktop client works with existing 0.4.0 servers and Android accounts. Find a username, send a message and retry pending text after reconnecting. Use Android for files, private groups and channels.
+Pair two logins for end-to-end encrypted direct text. Exchange public cards in person or through an independently authenticated channel and verify both before sending. Each encrypted conversation stays separate from cloud history. Signing out, expiry or replacing the login ends access.
 
-We tested all six directions between an Android emulator, Ubuntu 26.04 on X11 under KVM and a Windows GNU build under Wine 10. The [Windows x64 workflow](https://github.com/elsewire/desktop/actions/runs/49917639656) passed 30 tests and built the MSVC client. Interactive testing on native Windows is still pending.
+Cloud remains the default. Changing it affects new direct conversations only. Use Android for files, groups and channels. Already self-hosting? [Back up and upgrade the stack](https://github.com/elsewire/standalone/tree/v0.6.0#upgrade-to-060) before pairing.
 
 | Component | Purpose |
 | --- | --- |
@@ -22,6 +22,6 @@ We tested all six directions between an Android emulator, Ubuntu 26.04 on X11 un
 
 ### Testing and security
 
-This source preview includes no hosted instance, public APK or desktop binaries. Use synthetic accounts and test files on a private host. The operator can read messages and attachments. There is no end-to-end encryption or production push delivery.
+This source preview includes no hosted instance, public APK or desktop binaries. Use synthetic accounts and test files on a private host. The operator can read cloud messages and attachments and sees Secret Chat routing metadata, timing and sizes. Secret Chats have no external security audit or forward secrecy. See the [security limits](https://github.com/elsewire/standalone/tree/v0.6.0#secret-chats).
 
 [Report a vulnerability privately](https://github.com/elsewire/.github/security/advisories/new). Please keep sensitive details out of public issues.
